@@ -1,0 +1,1 @@
+export default function robots(){return {rules:{userAgent:'*',allow:process.env.SITE_LIVE==='true'?'/':'',disallow:process.env.SITE_LIVE==='true'?'/studio':'/'},sitemap:'https://www.roaring-adventures.com/sitemap.xml'}}

@@ -1,0 +1,859 @@
+[
+  {
+    "_id": "product-7-mile-beach-glass-kayak-photoshoot",
+    "_type": "product",
+    "title": "7-Mile Beach Glass Kayak Photoshoot",
+    "slug": "7-mile-beach-glass-kayak-photoshoot",
+    "destination": "negril",
+    "description": "Capture unforgettable vacation photos in a crystal-clear kayak along Negril’s famous Seven Mile Beach. This experience combines a tropical beach setting, a professionally styled kayak photoshoot, and convenient private transportation.",
+    "price": "Negril: $150 pp\nMontego Bay: $220 pp",
+    "details": "ALL-INCLUSIVE EXPERIENCE — activity + private round-trip transportation included.",
+    "rates": [
+      {
+        "pickup": "Negril",
+        "mode": "person",
+        "base": 150,
+        "minimum": 0
+      },
+      {
+        "pickup": "Montego Bay",
+        "mode": "person",
+        "base": 220,
+        "minimum": 0
+      }
+    ],
+    "category": "Adventure",
+    "image": null
+  },
+  {
+    "_id": "product-catamaran-experience",
+    "_type": "product",
+    "title": "Catamaran Experience",
+    "slug": "catamaran-experience",
+    "destination": "negril",
+    "description": "Cruise Jamaica’s beautiful coastline with music, ocean views, swimming and a lively island atmosphere. Ask about available catamaran options, including select boats with a waterslide.",
+    "price": "Negril: $150 pp\nMontego Bay: $270 pp",
+    "details": "Activity + transportation included. Ask about the optional catamaran with waterslide.",
+    "rates": [
+      {
+        "pickup": "Negril",
+        "mode": "person",
+        "base": 150,
+        "minimum": 0
+      },
+      {
+        "pickup": "Montego Bay",
+        "mode": "person",
+        "base": 270,
+        "minimum": 0
+      }
+    ],
+    "category": "Adventure",
+    "image": null
+  },
+  {
+    "_id": "product-rick-s-cafe",
+    "_type": "product",
+    "title": "Rick’s Cafe",
+    "slug": "rick-s-cafe",
+    "destination": "negril",
+    "description": "Experience one of Negril’s most iconic sunset destinations, known for dramatic cliffside views, live entertainment and daring cliff divers. Enjoy the atmosphere at your own pace with private round-trip transportation.",
+    "price": "Negril: $20 pp\n$40 minimum",
+    "details": "Private round-trip transportation from the Negril area.",
+    "rates": [
+      {
+        "pickup": "Negril",
+        "mode": "person",
+        "base": 20,
+        "minimum": 40
+      }
+    ],
+    "category": "Adventure",
+    "image": null
+  },
+  {
+    "_id": "product-negril-highlights",
+    "_type": "product",
+    "title": "Negril Highlights",
+    "slug": "negril-highlights",
+    "destination": "negril",
+    "description": "Discover the best of Negril in one flexible private outing, with time along Seven Mile Beach, the scenic West End and a stop at legendary Rick’s Cafe. A great introduction to Negril for guests visiting from Montego Bay.",
+    "price": "Montego Bay: $200 (1–2)\n$250 (3–5)",
+    "details": "Seven Mile Beach + West End + Rick’s Cafe.",
+    "rates": [
+      {
+        "pickup": "Montego Bay",
+        "mode": "flat",
+        "base": 200,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "pickup": "Montego Bay",
+        "mode": "flat",
+        "base": 250,
+        "min": 3,
+        "max": 5
+      }
+    ],
+    "category": "Adventure",
+    "image": null
+  },
+  {
+    "_id": "product-benta-falls",
+    "_type": "product",
+    "title": "Benta Falls",
+    "slug": "benta-falls",
+    "destination": "negril",
+    "description": "Escape into Jamaica’s lush countryside for a guided waterfall experience featuring cascading falls, natural swimming pools and a scenic waterfall hike. Guests can also ask about the optional natural limestone body treatment.",
+    "price": "Negril: $180 (1–2) +$40 each additional person \nMontego Bay: $250 (1–2) +$40 each additional person",
+    "details": "Admission separate.",
+    "rates": [
+      {
+        "pickup": "Negril",
+        "mode": "extra",
+        "base": 180,
+        "extra": 40
+      },
+      {
+        "pickup": "Montego Bay",
+        "mode": "extra",
+        "base": 250,
+        "extra": 40
+      }
+    ],
+    "category": "Adventure",
+    "image": null
+  },
+  {
+    "_id": "product-rastasafari",
+    "_type": "product",
+    "title": "RastaSafari",
+    "slug": "rastasafari",
+    "destination": "negril",
+    "description": "Explore Jamaica’s countryside on a guided off-road adventure through local communities, rivers and beautiful rural landscapes while learning about Rastafarian culture. The experience also features authentic Jamaican food and opportunities to connect with the island beyond the resort.",
+    "price": "Negril: $180 (1–2) +$40 each additional person \nMontego Bay: $250 (1–2) +$40 each additional person",
+    "details": "Admission/activity fee separate.",
+    "rates": [
+      {
+        "pickup": "Negril",
+        "mode": "extra",
+        "base": 180,
+        "extra": 40
+      },
+      {
+        "pickup": "Montego Bay",
+        "mode": "extra",
+        "base": 250,
+        "extra": 40
+      }
+    ],
+    "category": "Adventure",
+    "image": null
+  },
+  {
+    "_id": "product-benta-falls-rastasafari",
+    "_type": "product",
+    "title": "Benta Falls + RastaSafari",
+    "slug": "benta-falls-rastasafari",
+    "destination": "negril",
+    "description": "Combine two authentic Westmoreland experiences in one unforgettable day. Explore the waterfalls and natural pools of Benta Falls, then discover Jamaica’s countryside, communities and Rastafarian culture on a RastaSafari adventure.",
+    "price": "Negril: $275 (1–2) +$50 each additional person \nMontego Bay: $350 (1–2) +$50 each additional person",
+    "details": "FEATURED BUNDLE — two experiences, one private driver.",
+    "rates": [
+      {
+        "pickup": "Negril",
+        "mode": "extra",
+        "base": 275,
+        "extra": 50
+      },
+      {
+        "pickup": "Montego Bay",
+        "mode": "extra",
+        "base": 350,
+        "extra": 50
+      }
+    ],
+    "category": "Adventure",
+    "image": null
+  },
+  {
+    "_id": "product-mayfield-falls-mineral-springs",
+    "_type": "product",
+    "title": "Mayfield Falls & Mineral Springs",
+    "slug": "mayfield-falls-mineral-springs",
+    "destination": "negril",
+    "description": "Journey into Jamaica’s lush interior to explore refreshing river pools, mineral springs and beautiful natural waterfalls. This relaxed nature experience is ideal for guests who want to swim, explore and enjoy a quieter side of Jamaica.",
+    "price": "Negril: $200 (1–2) +$50 each additional person \nMontego Bay: $275 (1–2) +$50 each additional person",
+    "details": "Admission separate.",
+    "rates": [
+      {
+        "pickup": "Negril",
+        "mode": "extra",
+        "base": 200,
+        "extra": 50
+      },
+      {
+        "pickup": "Montego Bay",
+        "mode": "extra",
+        "base": 275,
+        "extra": 50
+      }
+    ],
+    "category": "Adventure",
+    "image": null
+  },
+  {
+    "_id": "product-blue-hole-mineral-spring-rastafari-herb-farm",
+    "_type": "product",
+    "title": "Blue Hole Mineral Spring + Rastafari Herb Farm",
+    "slug": "blue-hole-mineral-spring-rastafari-herb-farm",
+    "destination": "negril",
+    "description": "Visit the famous Blue Hole Mineral Spring for a refreshing swim surrounded by limestone cliffs, then experience a local Rastafari herb farm. This excursion blends natural beauty, local culture and an authentic look at rural Jamaican life.",
+    "price": "Negril: $120 (1–2) +$30 each additional person \nMontego Bay: $200 (1–2) +$35 each additional person",
+    "details": "Admission separate.",
+    "rates": [
+      {
+        "pickup": "Negril",
+        "mode": "extra",
+        "base": 120,
+        "extra": 30
+      },
+      {
+        "pickup": "Montego Bay",
+        "mode": "extra",
+        "base": 200,
+        "extra": 35
+      }
+    ],
+    "category": "Adventure",
+    "image": null
+  },
+  {
+    "_id": "product-negril-local-beach-hopping",
+    "_type": "product",
+    "title": "Negril Local Beach Hopping",
+    "slug": "negril-local-beach-hopping",
+    "destination": "negril",
+    "description": "Go beyond the resort and discover a collection of beautiful local beaches, including Long Bay, Bull’s Bay and Half Moon Beach. Enjoy a relaxed, flexible day of swimming, beach time and local exploration with your private driver.",
+    "price": "Negril: $120 (1–2) +$30 each additional person \nMontego Bay: $220 (1–2) +$40 each additional person",
+    "details": "Long Bay + Bull’s Bay + Half Moon Beach. Optional Rick’s Cafe stop when timing permits.",
+    "rates": [
+      {
+        "pickup": "Negril",
+        "mode": "extra",
+        "base": 120,
+        "extra": 30
+      },
+      {
+        "pickup": "Montego Bay",
+        "mode": "extra",
+        "base": 220,
+        "extra": 40
+      }
+    ],
+    "category": "Adventure",
+    "image": null
+  },
+  {
+    "_id": "product-one-south-coast-attraction",
+    "_type": "product",
+    "title": "One South Coast Attraction",
+    "slug": "one-south-coast-attraction",
+    "destination": "south-coast",
+    "description": "Choose one signature South Coast experience—YS Falls, Appleton Estate, Black River Safari or Pelican Bar—and enjoy the journey with private round-trip transportation. Perfect for guests who want a focused excursion with flexibility built in.",
+    "price": "Negril: $200 (1–2) +$50 each additional person \nMontego Bay: $275 (1–2) +$50 each additional person",
+    "details": "Choose YS Falls, Appleton Estate, Black River Safari or Pelican Bar. Admission separate.",
+    "rates": [
+      {
+        "pickup": "Negril",
+        "mode": "extra",
+        "base": 200,
+        "extra": 50
+      },
+      {
+        "pickup": "Montego Bay",
+        "mode": "extra",
+        "base": 275,
+        "extra": 50
+      }
+    ],
+    "category": "Adventure",
+    "image": null
+  },
+  {
+    "_id": "product-south-coast-duo",
+    "_type": "product",
+    "title": "South Coast Duo",
+    "slug": "south-coast-duo",
+    "destination": "south-coast",
+    "description": "Choose two compatible South Coast attractions and experience more of Jamaica in one private day. Pair waterfalls, rum heritage, wildlife or an offshore bar experience while saving on transportation.",
+    "price": "Negril: $275 (1–2) +$60 each additional person \nMontego Bay: $350 (1–2) +$60 each additional person",
+    "details": "BUNDLE & SAVE — choose any two compatible South Coast attractions.",
+    "rates": [
+      {
+        "pickup": "Negril",
+        "mode": "extra",
+        "base": 275,
+        "extra": 60
+      },
+      {
+        "pickup": "Montego Bay",
+        "mode": "extra",
+        "base": 350,
+        "extra": 60
+      }
+    ],
+    "category": "Adventure",
+    "image": null
+  },
+  {
+    "_id": "product-south-coast-trio",
+    "_type": "product",
+    "title": "South Coast Trio",
+    "slug": "south-coast-trio",
+    "destination": "south-coast",
+    "description": "Experience three South Coast favorites in one full day: cruise the Black River in search of native wildlife, discover Jamaica’s rum-making heritage at Appleton Estate, and unwind among the waterfalls and natural pools of YS Falls.",
+    "price": "Negril: $350 (1–2) +$70 each additional person \nMontego Bay: $425 (1–2) +$70 each additional person",
+    "details": "FEATURED — Black River Safari + Appleton Estate + YS Falls.",
+    "rates": [
+      {
+        "pickup": "Negril",
+        "mode": "extra",
+        "base": 350,
+        "extra": 70
+      },
+      {
+        "pickup": "Montego Bay",
+        "mode": "extra",
+        "base": 425,
+        "extra": 70
+      }
+    ],
+    "category": "Adventure",
+    "image": null
+  },
+  {
+    "_id": "product-ultimate-south-coast",
+    "_type": "product",
+    "title": "Ultimate South Coast",
+    "slug": "ultimate-south-coast",
+    "destination": "south-coast",
+    "description": "Make a full day of Jamaica’s South Coast with Black River Safari, Appleton Estate, YS Falls and the famous Pelican Bar. This extended private itinerary brings together wildlife, culture, waterfalls and a one-of-a-kind offshore experience.",
+    "price": "Custom Quote",
+    "details": "Black River + Appleton + YS Falls + Pelican Bar. Extended full-day itinerary.",
+    "rates": [],
+    "category": "Adventure",
+    "image": null
+  },
+  {
+    "_id": "product-bamboo-rafting",
+    "_type": "product",
+    "title": "Bamboo Rafting",
+    "slug": "bamboo-rafting",
+    "destination": "montego-bay",
+    "description": "Relax on a traditional bamboo raft as a local guide takes you along one of Jamaica’s scenic rivers. Enjoy tropical surroundings and an easygoing island experience away from the crowds.",
+    "price": "Montego Bay: $120 pp\nNegril: $160 pp",
+    "details": "ACTIVITY + TRANSPORTATION INCLUDED.",
+    "rates": [
+      {
+        "pickup": "Montego Bay",
+        "mode": "person",
+        "base": 120,
+        "minimum": 0
+      },
+      {
+        "pickup": "Negril",
+        "mode": "person",
+        "base": 160,
+        "minimum": 0
+      }
+    ],
+    "category": "Adventure",
+    "image": null
+  },
+  {
+    "_id": "product-horseback-riding",
+    "_type": "product",
+    "title": "Horseback Riding",
+    "slug": "horseback-riding",
+    "destination": "montego-bay",
+    "description": "Explore Jamaica on horseback along scenic trails before enjoying the unique experience of riding into the Caribbean Sea. A memorable combination of adventure, scenery and island fun.",
+    "price": "Montego Bay: $120 pp\nNegril: $160 pp",
+    "details": "ACTIVITY + TRANSPORTATION INCLUDED.",
+    "rates": [
+      {
+        "pickup": "Montego Bay",
+        "mode": "person",
+        "base": 120,
+        "minimum": 0
+      },
+      {
+        "pickup": "Negril",
+        "mode": "person",
+        "base": 160,
+        "minimum": 0
+      }
+    ],
+    "category": "Adventure",
+    "image": null
+  },
+  {
+    "_id": "product-atv-adventure",
+    "_type": "product",
+    "title": "ATV Adventure",
+    "slug": "atv-adventure",
+    "destination": "montego-bay",
+    "description": "Ride through Jamaica’s countryside on an exciting guided ATV adventure featuring rugged trails, tropical scenery and plenty of island energy. No ordinary sightseeing tour—this experience lets you get off the main road and into the landscape.",
+    "price": "Montego Bay: $120 pp\nNegril: $160 pp",
+    "details": "ACTIVITY + TRANSPORTATION INCLUDED.",
+    "rates": [
+      {
+        "pickup": "Montego Bay",
+        "mode": "person",
+        "base": 120,
+        "minimum": 0
+      },
+      {
+        "pickup": "Negril",
+        "mode": "person",
+        "base": 160,
+        "minimum": 0
+      }
+    ],
+    "category": "Adventure",
+    "image": null
+  },
+  {
+    "_id": "product-luminous-lagoon",
+    "_type": "product",
+    "title": "Luminous Lagoon",
+    "slug": "luminous-lagoon",
+    "destination": "montego-bay",
+    "description": "Take an evening boat ride across Jamaica’s famous bioluminescent lagoon and watch the water glow as microscopic organisms illuminate around you. Guests may have an opportunity to swim in the glowing water when conditions permit.",
+    "price": "Montego Bay: $110 pp\nNegril: $150 pp",
+    "details": "Activity + transportation included.",
+    "rates": [
+      {
+        "pickup": "Montego Bay",
+        "mode": "person",
+        "base": 110,
+        "minimum": 0
+      },
+      {
+        "pickup": "Negril",
+        "mode": "person",
+        "base": 150,
+        "minimum": 0
+      }
+    ],
+    "category": "Adventure",
+    "image": null
+  },
+  {
+    "_id": "product-go-karting",
+    "_type": "product",
+    "title": "Go Karting",
+    "slug": "go-karting",
+    "destination": "montego-bay",
+    "description": "Add some friendly competition to your Jamaica vacation with a fast-paced go-karting experience. A fun option for couples, families and groups looking for something different beyond the beach.",
+    "price": "Montego Bay: $60 pp\nNegril: $90 pp",
+    "details": "Activity + transportation included.",
+    "rates": [
+      {
+        "pickup": "Montego Bay",
+        "mode": "person",
+        "base": 60,
+        "minimum": 0
+      },
+      {
+        "pickup": "Negril",
+        "mode": "person",
+        "base": 90,
+        "minimum": 0
+      }
+    ],
+    "category": "Adventure",
+    "image": null
+  },
+  {
+    "_id": "product-private-nightlife-transportation-2727",
+    "_type": "product",
+    "title": "Private Nightlife Transportation — 2727",
+    "slug": "private-nightlife-transportation-2727",
+    "destination": "montego-bay",
+    "description": "Enjoy a night out with convenient private transportation so your group can focus on the music, dancing and nightlife. Your driver handles the ride while you experience one of Montego Bay’s popular entertainment spots.",
+    "price": "Montego Bay: $120 minimum (1–2) +$30 each additional person \nNegril: $260 up to 5",
+    "details": "Private evening/nightlife transportation.",
+    "rates": [
+      {
+        "pickup": "Montego Bay",
+        "mode": "extra",
+        "base": 120,
+        "extra": 30
+      },
+      {
+        "pickup": "Negril",
+        "mode": "flat",
+        "base": 260,
+        "min": 1,
+        "max": 5
+      }
+    ],
+    "category": "Adventure",
+    "image": null
+  },
+  {
+    "_id": "product-single-ocho-rios-attraction",
+    "_type": "product",
+    "title": "Single Ocho Rios Attraction",
+    "slug": "single-ocho-rios-attraction",
+    "destination": "ocho-rios",
+    "description": "Choose one of Ocho Rios’ signature attractions—Dunn’s River Falls, Blue Hole or Mystic Mountain—and enjoy a private journey from your resort or villa. Build the day around the experience that best matches your interests.",
+    "price": "Montego Bay: $250 (1–2) +$50 each additional person \nNegril: $350 (1–2) +$60 each additional person",
+    "details": "Choose Dunn’s River Falls, Blue Hole or Mystic Mountain. Admission separate.",
+    "rates": [
+      {
+        "pickup": "Montego Bay",
+        "mode": "extra",
+        "base": 250,
+        "extra": 50
+      },
+      {
+        "pickup": "Negril",
+        "mode": "extra",
+        "base": 350,
+        "extra": 60
+      }
+    ],
+    "category": "Adventure",
+    "image": null
+  },
+  {
+    "_id": "product-ocho-rios-duo",
+    "_type": "product",
+    "title": "Ocho Rios Duo",
+    "slug": "ocho-rios-duo",
+    "destination": "ocho-rios",
+    "description": "Choose two Ocho Rios favorites and turn the drive into a full adventure day. Combine waterfalls, swimming and mountain activities while saving on transportation by visiting both attractions in one trip.",
+    "price": "Montego Bay: $300 (1–2) +$60 each additional person \nNegril: $425 (1–2) +$70 each additional person",
+    "details": "BUNDLE & SAVE — choose two: Dunn’s River, Blue Hole or Mystic Mountain.",
+    "rates": [
+      {
+        "pickup": "Montego Bay",
+        "mode": "extra",
+        "base": 300,
+        "extra": 60
+      },
+      {
+        "pickup": "Negril",
+        "mode": "extra",
+        "base": 425,
+        "extra": 70
+      }
+    ],
+    "category": "Adventure",
+    "image": null
+  },
+  {
+    "_id": "product-ocho-rios-triple-adventure",
+    "_type": "product",
+    "title": "Ocho Rios Triple Adventure",
+    "slug": "ocho-rios-triple-adventure",
+    "destination": "ocho-rios",
+    "description": "Make the most of your Ocho Rios day with Dunn’s River Falls, Blue Hole and Mystic Mountain in one private itinerary. This action-filled combination brings together waterfalls, natural swimming and elevated adventure experiences.",
+    "price": "Montego Bay: $375 (1–2) +$70 each additional person \nNegril: $500 (1–2) +$80 each additional person",
+    "details": "Dunn’s River + Blue Hole + Mystic Mountain. Admission separate.",
+    "rates": [
+      {
+        "pickup": "Montego Bay",
+        "mode": "extra",
+        "base": 375,
+        "extra": 70
+      },
+      {
+        "pickup": "Negril",
+        "mode": "extra",
+        "base": 500,
+        "extra": 80
+      }
+    ],
+    "category": "Adventure",
+    "image": null
+  },
+  {
+    "_id": "product-nine-mile-bob-marley-experience",
+    "_type": "product",
+    "title": "Nine Mile / Bob Marley Experience",
+    "slug": "nine-mile-bob-marley-experience",
+    "destination": "ocho-rios",
+    "description": "Journey into the hills of St. Ann to Nine Mile, the birthplace and final resting place of reggae legend Bob Marley. Learn about his early life, musical legacy and connection to the community that helped shape him.",
+    "price": "Montego Bay: $250 (1–2) +$50 each additional person \nNegril: $350 (1–2) +$60 each additional person",
+    "details": "Private transportation. Admission separate.",
+    "rates": [
+      {
+        "pickup": "Montego Bay",
+        "mode": "extra",
+        "base": 250,
+        "extra": 50
+      },
+      {
+        "pickup": "Negril",
+        "mode": "extra",
+        "base": 350,
+        "extra": 60
+      }
+    ],
+    "category": "Adventure",
+    "image": null
+  },
+  {
+    "_id": "product-from-ocho-rios",
+    "_type": "product",
+    "title": "From Ocho Rios",
+    "slug": "from-ocho-rios",
+    "destination": "kingston",
+    "description": "Travel privately to Kingston and customize your day around Jamaica’s music, history, food, art and cultural landmarks. Choose the stops that interest you most and explore the capital at your own pace.",
+    "price": "$600 round trip",
+    "details": "Private vehicle for up to 5 guests.",
+    "rates": [
+      {
+        "pickup": "Ocho Rios",
+        "mode": "flat",
+        "base": 600,
+        "min": 1,
+        "max": 5
+      }
+    ],
+    "category": "Adventure",
+    "image": null
+  },
+  {
+    "_id": "product-from-montego-bay",
+    "_type": "product",
+    "title": "From Montego Bay",
+    "slug": "from-montego-bay",
+    "destination": "kingston",
+    "description": "Travel privately to Kingston and customize your day around Jamaica’s music, history, food, art and cultural landmarks. Choose the stops that interest you most and explore the capital at your own pace.",
+    "price": "$800 round trip",
+    "details": "Private vehicle for up to 5 guests.",
+    "rates": [
+      {
+        "pickup": "Montego Bay",
+        "mode": "flat",
+        "base": 800,
+        "min": 1,
+        "max": 5
+      }
+    ],
+    "category": "Adventure",
+    "image": null
+  },
+  {
+    "_id": "product-from-negril",
+    "_type": "product",
+    "title": "From Negril",
+    "slug": "from-negril",
+    "destination": "kingston",
+    "description": "Travel privately to Kingston and customize your day around Jamaica’s music, history, food, art and cultural landmarks. Choose the stops that interest you most and explore the capital at your own pace.",
+    "price": "$850 round trip",
+    "details": "Private vehicle for up to 5 guests.",
+    "rates": [
+      {
+        "pickup": "Negril",
+        "mode": "flat",
+        "base": 850,
+        "min": 1,
+        "max": 5
+      }
+    ],
+    "category": "Adventure",
+    "image": null
+  },
+  {
+    "_id": "product-montego-bay-area",
+    "_type": "product",
+    "title": "Montego Bay Area",
+    "slug": "montego-bay-area",
+    "destination": "airport-transfer",
+    "description": "",
+    "price": "1–2: $70 OW / $130 RT\n3–5: $90 OW / $170 RT",
+    "details": "Hotels, resorts & Airbnbs approximately within 30 minutes of MBJ.",
+    "rates": [
+      {
+        "pickup": "Montego Bay airport",
+        "mode": "transfer",
+        "base": 70,
+        "roundtrip": 130,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "pickup": "Montego Bay airport",
+        "mode": "transfer",
+        "base": 90,
+        "roundtrip": 170,
+        "min": 3,
+        "max": 5
+      }
+    ],
+    "category": "Transportation",
+    "image": null
+  },
+  {
+    "_id": "product-trelawny-falmouth",
+    "_type": "product",
+    "title": "Trelawny / Falmouth",
+    "slug": "trelawny-falmouth",
+    "destination": "airport-transfer",
+    "description": "",
+    "price": "1–2: $100 OW / $190 RT\n3–5: $130 OW / $240 RT",
+    "details": "Approximately 45–60 minutes from MBJ.",
+    "rates": [
+      {
+        "pickup": "Montego Bay airport",
+        "mode": "transfer",
+        "base": 100,
+        "roundtrip": 190,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "pickup": "Montego Bay airport",
+        "mode": "transfer",
+        "base": 130,
+        "roundtrip": 240,
+        "min": 3,
+        "max": 5
+      }
+    ],
+    "category": "Transportation",
+    "image": null
+  },
+  {
+    "_id": "product-negril-area",
+    "_type": "product",
+    "title": "Negril Area",
+    "slug": "negril-area",
+    "destination": "airport-transfer",
+    "description": "",
+    "price": "1–2: $120 OW / $220 RT\n3–5: $150 OW / $280 RT",
+    "details": "Approximately 60–90 minutes from MBJ.",
+    "rates": [
+      {
+        "pickup": "Montego Bay airport",
+        "mode": "transfer",
+        "base": 120,
+        "roundtrip": 220,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "pickup": "Montego Bay airport",
+        "mode": "transfer",
+        "base": 150,
+        "roundtrip": 280,
+        "min": 3,
+        "max": 5
+      }
+    ],
+    "category": "Transportation",
+    "image": null
+  },
+  {
+    "_id": "product-ocho-rios-area",
+    "_type": "product",
+    "title": "Ocho Rios Area",
+    "slug": "ocho-rios-area",
+    "destination": "airport-transfer",
+    "description": "",
+    "price": "1–2: $180 OW / $340 RT\n3–5: $220 OW / $410 RT",
+    "details": "Approximately 90–120 minutes from MBJ.",
+    "rates": [
+      {
+        "pickup": "Montego Bay airport",
+        "mode": "transfer",
+        "base": 180,
+        "roundtrip": 340,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "pickup": "Montego Bay airport",
+        "mode": "transfer",
+        "base": 220,
+        "roundtrip": 410,
+        "min": 3,
+        "max": 5
+      }
+    ],
+    "category": "Transportation",
+    "image": null
+  },
+  {
+    "_id": "product-kingston-ocho-rios",
+    "_type": "product",
+    "title": "Kingston → Ocho Rios",
+    "slug": "kingston-ocho-rios",
+    "destination": "airport-transfer",
+    "description": "",
+    "price": "$300 OW / $575 RT",
+    "details": "Private vehicle for up to 5 guests.",
+    "rates": [
+      {
+        "pickup": "Kingston airport",
+        "mode": "transfer",
+        "base": 300,
+        "roundtrip": 575,
+        "min": 1,
+        "max": 5
+      }
+    ],
+    "category": "Transportation",
+    "image": null
+  },
+  {
+    "_id": "product-kingston-montego-bay",
+    "_type": "product",
+    "title": "Kingston → Montego Bay",
+    "slug": "kingston-montego-bay",
+    "destination": "airport-transfer",
+    "description": "",
+    "price": "$400 OW / $750 RT",
+    "details": "Private vehicle for up to 5 guests.",
+    "rates": [
+      {
+        "pickup": "Kingston airport",
+        "mode": "transfer",
+        "base": 400,
+        "roundtrip": 750,
+        "min": 1,
+        "max": 5
+      }
+    ],
+    "category": "Transportation",
+    "image": null
+  },
+  {
+    "_id": "product-kingston-negril",
+    "_type": "product",
+    "title": "Kingston → Negril",
+    "slug": "kingston-negril",
+    "destination": "airport-transfer",
+    "description": "",
+    "price": "$425 OW / $800 RT",
+    "details": "Private vehicle for up to 5 guests.",
+    "rates": [
+      {
+        "pickup": "Kingston airport",
+        "mode": "transfer",
+        "base": 425,
+        "roundtrip": 800,
+        "min": 1,
+        "max": 5
+      }
+    ],
+    "category": "Transportation",
+    "image": null
+  }
+]
